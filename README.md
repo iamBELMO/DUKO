@@ -1,5 +1,13 @@
 # دوكو — DUKO CLUB
 
+## English overview
+
+DUKO is an Arabic multiplayer card game for 2–6 players with private rooms and automated players. The public frontend runs on GitHub Pages; room state, rules and scoring are handled by a hosted server with Cloudflare Workers and D1. The documented source separates UI, game logic, sessions, persistence and tests. Existing release notes report 57 passing tests and successful TypeScript/build checks; these were not independently rerun during this README update.
+
+[Live game](https://iambelmo.github.io/DUKO/) · [Developer portfolio](https://iambelmo.github.io/)
+
+---
+
 لعبة ورق عربية أونلاين من 2 إلى 6 لاعبين، بغرف خاصة، حرق سريع، كرامات 7–10، ولاعبين آليين.
 
 **[العب دوكو على GitHub Pages](https://iambelmo.github.io/DUKO/)** · [رابط الاستضافة الآخر](https://duko-club-belmo.max083522.chatgpt.site)
